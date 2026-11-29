@@ -1,4 +1,11 @@
-from jovian.pythondsa import evaluate_test_cases
+import sys
+import os
+
+# Add project root to path for local_pythondsa
+# __file__ is in Lessons/.py/, need to go up 2 levels to project root
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+from local_pythondsa import evaluate_test_cases
 
 tests2 = []
 

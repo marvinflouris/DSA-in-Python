@@ -1,0 +1,40 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb.checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter specific
+*.ipynb~
+
+# Large media (already in repo but don't add more)
+*.webm
+*.mp4
+*.mov
+
+# Local config (don't commit personal settings)
+local_config.py
